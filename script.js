@@ -892,4 +892,3 @@ renderDifficulty();
 renderSaved();
 refreshCollections();
 showScreen("setupScreen");
-https://github.com/vrts2244s6-bot/mental-math-/edit/main/script.js
