@@ -1,0 +1,14 @@
+
+{
+  "id": "./",
+  "name": "Устный счёт",
+  "short_name": "Устный счёт",
+  "description": "Тренажёр устного счёта",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7"
+}
