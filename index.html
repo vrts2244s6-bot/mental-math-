@@ -3,9 +3,11 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2f2f7">
   <title>Устный счёт</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -13,27 +15,119 @@
 
   <nav>
     <button id="training">Тренировка</button>
-    <button id="settings">Настройки</button>
+    <button id="settings">Сборники</button>
     <button id="progress">Прогресс</button>
   </nav>
 
   <main>
-    <div id="timer">00:00</div>
-    <div id="example">Начать тренировку</div>
 
-    <button id="repeat">Повторить голосом</button>
+    <section id="setupScreen">
+      <h2>Тренировка</h2>
 
-    <input id="answer" type="text"
-      inputmode="decimal"
-      placeholder="Введите ответ">
+      <label for="collectionSelect">
+        Сборник примеров
+      </label>
+      <select id="collectionSelect"></select>
 
-    <button id="submit">Ответить</button>
-    <button id="start">Начать</button>
+      <label for="duration">
+        Продолжительность, мин.
+      </label>
+      <input id="duration" type="number"
+        min="1" max="180" value="5">
 
-    <div id="feedback"></div>
+      <label for="mode">Режим тренировки</label>
+      <select id="mode">
+        <option value="visual">Визуальный</option>
+        <option value="audio">Голосовой</option>
+        <option value="both">
+          Визуальный + голосовой
+        </option>
+      </select>
+
+      <button id="start">Начать тренировку</button>
+      <div id="setupMessage"></div>
+    </section>
+
+    <section id="settingsScreen" hidden>
+      <h2>Выбор сложности</h2>
+
+      <div id="difficultyMenu"></div>
+      <div id="selectedCount"></div>
+
+      <input id="collectionName" type="text"
+        placeholder="Название сборника"
+        maxlength="80">
+
+      <button id="saveCollection">
+        Сохранить сборник
+      </button>
+
+      <div id="settingsMessage"></div>
+
+      <h2>Мои сборники</h2>
+      <div id="savedCollections"></div>
+    </section>
+
+    <section id="sessionScreen" hidden>
+
+      <div class="session-header">
+        <span id="sessionName"></span>
+        <span id="timer">05:00</span>
+      </div>
+
+      <div id="attemptHistory"
+        aria-label="История ответов"></div>
+
+      <div id="questionNumber">Пример №1</div>
+
+      <div id="example"></div>
+
+      <input id="answer" type="text"
+        inputmode="numeric"
+        autocomplete="off"
+        placeholder="Введите ответ">
+
+      <button id="repeat">
+        Повторить голосом
+      </button>
+
+      <button id="submit">Ответить</button>
+
+      <div class="button-row">
+        <button id="giveUp">Сдаюсь</button>
+        <button id="finish">Завершить</button>
+      </div>
+
+      <div id="feedback" aria-live="polite"></div>
+
+      <button id="nextQuestion" hidden>
+        Продолжить
+      </button>
+
+    </section>
+
+    <section id="progressScreen" hidden>
+      <h2>История тренировок</h2>
+
+      <label for="progressFilter">Сборник</label>
+      <select id="progressFilter"></select>
+
+      <div id="progressList"></div>
+    </section>
+
+    <section id="resultScreen" hidden>
+      <h2>Тренировка завершена</h2>
+
+      <div id="sessionResult"></div>
+
+      <button id="backToTraining">
+        Новая тренировка
+      </button>
+    </section>
+
   </main>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 
 </body>
 </html>
