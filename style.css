@@ -254,3 +254,106 @@ input[type="checkbox"] {
 .warning {
   color: #b88600;
 }
+
+/* Расширенная статистика */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.stats-item {
+  background: #f2f2f7;
+  border-radius: 14px;
+  padding: 14px 10px;
+  text-align: left;
+}
+
+.stats-item small {
+  display: block;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.stats-item strong {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+button.inactive {
+  background: #ededf0;
+  color: #666;
+}
+
+.chart-caption {
+  font-size: 12px;
+  color: #888;
+  text-align: left;
+  margin: 14px 0 0;
+}
+
+.progress-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 20px;
+}
+
+.stats-counts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 16px 0;
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.stats-counts div {
+  text-align: center;
+}
+
+.stats-counts small {
+  display: block;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.stats-counts strong {
+  display: block;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.stats-row span {
+  color: #666;
+}
+
+.stats-row strong {
+  text-align: right;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-card {
+  margin-bottom: 14px;
+}
+
+#progressList h2 {
+  margin-top: 24px;
+}
