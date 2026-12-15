@@ -438,3 +438,75 @@ button.inactive {
   font-size: 14px;
   overflow-y: auto;
 }
+
+/* Компактный экран тренировки */
+
+body:has(#sessionScreen:not([hidden])) {
+  padding: 8px 12px;
+  padding-top: max(8px, env(safe-area-inset-top));
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+body:has(#sessionScreen:not([hidden])) h1,
+body:has(#sessionScreen:not([hidden])) nav {
+  display: none;
+}
+
+body:has(#sessionScreen:not([hidden])) main {
+  padding: 12px;
+}
+
+#sessionScreen .session-header {
+  margin: 0;
+}
+
+#sessionScreen #attemptHistory {
+  height: 28px;
+  max-height: 28px;
+  padding: 2px 0;
+  margin: 4px 0;
+  overflow-y: auto;
+}
+
+#sessionScreen #questionNumber {
+  margin-top: 6px;
+}
+
+#sessionScreen #example {
+  margin: 6px 0;
+}
+
+#sessionScreen .button-row {
+  margin: 0;
+  gap: 6px;
+}
+
+#sessionScreen .button-row button {
+  margin: 4px 0;
+}
+
+#sessionScreen #answer {
+  height: 44px;
+  margin: 6px 0;
+  box-sizing: border-box;
+}
+
+#sessionScreen #keypad {
+  gap: 6px;
+  margin: 4px 0 6px;
+}
+
+#sessionScreen #keypad button {
+  height: 58px;
+}
+
+#sessionScreen #repeat {
+  height: 144px;
+  margin: 4px 0;
+}
+
+#sessionScreen #feedback {
+  height: 24px;
+  min-height: 24px;
+  margin: 4px 0 0;
+}
