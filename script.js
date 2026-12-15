@@ -892,3 +892,54 @@ renderDifficulty();
 renderSaved();
 refreshCollections();
 showScreen("setupScreen");
+
+// Встроенная цифровая клавиатура
+
+document.querySelectorAll("#keypad [data-key]")
+  .forEach(button => {
+    button.addEventListener("click", () => {
+      if (!session || waiting || $("answer").disabled) return;
+
+      const key = button.dataset.key;
+      const answer = $("answer");
+
+      if (key === "delete") {
+        answer.value = answer.value.slice(0, -1);
+      } else {
+        answer.value += key;
+      }
+    });
+  });
+
+// Переключение кнопки «Ответ» / «Далее»
+
+$("submit").onclick = () => {
+  if (waiting) {
+    $("nextQuestion").click();
+  } else {
+    checkAnswer();
+  }
+};
+
+const keypadObserver = new MutationObserver(() => {
+  $("submit").textContent = waiting ? "Далее" : "Ответ";
+  $("submit").disabled = false;
+  $("nextQuestion").style.display = "none";
+
+  document.querySelectorAll("#keypad [data-key]")
+    .forEach(button => {
+      button.disabled = $("answer").disabled;
+    });
+});
+
+keypadObserver.observe($("nextQuestion"), {
+  attributes: true,
+  attributeFilter: ["hidden"]
+});
+
+keypadObserver.observe($("answer"), {
+  attributes: true,
+  attributeFilter: ["disabled"]
+});
+
+$("nextQuestion").style.display = "none";
