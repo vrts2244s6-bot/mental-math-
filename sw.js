@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "mental-math-v4";
+const CACHE_NAME = "mental-math-v5";
 
 const FILES = [
   "./",
