@@ -83,25 +83,40 @@
 
       <div id="questionNumber">Пример №1</div>
 
-      <div id="example"></div>
+<div id="example"></div>
 
-      <input id="answer" type="text"
-        inputmode="numeric"
-        autocomplete="off"
-        placeholder="Введите ответ">
+<div class="button-row">
+  <button id="giveUp">Сдаюсь</button>
+  <button id="finish">Завершить</button>
+</div>
 
-      <button id="repeat">
-        Повторить голосом
-      </button>
+<input id="answer" type="text"
+  inputmode="none"
+  autocomplete="off"
+  placeholder="Ответ"
+  readonly>
 
-      <button id="submit">Ответить</button>
+<div id="keypad">
+  <button data-key="1">1</button>
+  <button data-key="2">2</button>
+  <button data-key="3">3</button>
 
-      <div class="button-row">
-        <button id="giveUp">Сдаюсь</button>
-        <button id="finish">Завершить</button>
-      </div>
+  <button data-key="4">4</button>
+  <button data-key="5">5</button>
+  <button data-key="6">6</button>
 
-      <div id="feedback" aria-live="polite"></div>
+  <button data-key="7">7</button>
+  <button data-key="8">8</button>
+  <button data-key="9">9</button>
+
+  <button data-key="delete">⌫</button>
+  <button data-key="0">0</button>
+  <button id="submit">Ответ</button>
+</div>
+
+<button id="repeat">
+  Повторить голосом
+</button>
 
       <button id="nextQuestion" hidden>
         Продолжить
