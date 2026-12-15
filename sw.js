@@ -1,10 +1,10 @@
 
-const CACHE_NAME = "mental-math-v7";
+const CACHE_NAME = "mental-math-v8";
 
 const FILES = [
   "./",
   "./index.html",
-  "./style.css?v=4",
+  "./style.css?v=5",
   "./script.js?v=2",
   "./manifest.json"
 ];
