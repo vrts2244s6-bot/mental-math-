@@ -357,3 +357,84 @@ button.inactive {
 #progressList h2 {
   margin-top: 24px;
 }
+
+/* Встроенная цифровая клавиатура */
+
+#keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 4px 0 10px;
+}
+
+#keypad button {
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  font-weight: 500;
+  background: #ededf0;
+  color: #222;
+  border-radius: 12px;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#keypad #submit {
+  background: #222;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#answer {
+  height: 52px;
+  margin: 8px 0;
+  padding: 8px;
+  font-size: 28px;
+  text-align: center;
+  caret-color: transparent;
+}
+
+#repeat {
+  height: 144px;
+  width: 100%;
+  margin: 4px 0;
+  font-size: 18px;
+  font-weight: 500;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#sessionScreen #example {
+  margin: 12px 0;
+}
+
+#sessionScreen #questionNumber {
+  margin-top: 8px;
+}
+
+#sessionScreen .button-row {
+  gap: 8px;
+}
+
+#sessionScreen .button-row button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+#attemptHistory {
+  height: 40px;
+  padding: 6px 0;
+  margin: 8px 0;
+  align-content: flex-start;
+}
+
+#feedback {
+  height: 44px;
+  margin: 6px 0 0;
+  font-size: 14px;
+  overflow-y: auto;
+}
